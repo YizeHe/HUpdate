@@ -1,0 +1,7 @@
+{
+    "name": "多模块示例",
+    "version": "1.0.0",
+    "description": "演示多文件模块导入的示例程序",
+    "author": "HUpdate",
+    "entry": "main.py"
+}

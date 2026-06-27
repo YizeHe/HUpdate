@@ -1,0 +1,7 @@
+{
+    "name": "Hello World",
+    "version": "1.0.0",
+    "description": "最简单的示例程序",
+    "author": "HUpdate",
+    "entry": "main.py"
+}

@@ -1,0 +1,7 @@
+{
+    "name": "依赖示例",
+    "version": "1.0.0",
+    "description": "演示自动依赖安装的示例程序",
+    "author": "HUpdate",
+    "entry": "main.py"
+}
